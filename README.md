@@ -39,8 +39,6 @@ FakeShield/
 ├── requirements.txt # Dependencies
 └── README.md # Project documentation
 
-yaml
-Copy code
 
 ---
 
@@ -51,18 +49,12 @@ Copy code
 git clone https://github.com/<your-username>/FakeShield.git
 cd FakeShield
 2️⃣ Install Dependencies
-bash
-Copy code
 pip install -r requirements.txt
 3️⃣ Train the Model
-bash
-Copy code
 python train_model.py
 This will generate fakeshield_model.pkl.
 
 4️⃣ Run the Web App
-bash
-Copy code
 python app.py
 App runs at 👉 http://127.0.0.1:5000
 
