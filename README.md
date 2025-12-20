@@ -46,7 +46,7 @@ FakeShield/
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/<your-username>/FakeShield.git
+git clone https://github.com/AarthySwetha/FakeShield
 cd FakeShield
 2️⃣ Install Dependencies
 pip install -r requirements.txt
